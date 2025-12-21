@@ -1,0 +1,6 @@
+# VS Code temp files
+tempCodeRunnerFile.*
+models/
+__pycache__/
+*.pyc
+tempCodeRunnerFile.py

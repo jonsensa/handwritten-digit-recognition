@@ -1,7 +1,10 @@
 streamlit
 tensorflow
+tensorflow-datasets
 numpy
 scikit-learn
-pillow
 joblib
+pillow
+opencv-python
+scikit-image
 matplotlib
